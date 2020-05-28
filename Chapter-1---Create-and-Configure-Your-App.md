@@ -35,7 +35,7 @@ All you have to do is type the name of the plugin in the search box and let Side
 Let's move to the next chapter and see how you can build your new app.
 
 <div class="next-chapter-link-container">
-  <a href="build">Continue to Chapter 2 - Build Your App</a>
+  <a href="https://github.com/ProgressNS/sidekick-docs/wiki/Chapter-2---Build-Your-App">Continue to Chapter 2 - Build Your App</a>
 </div>
 
 
