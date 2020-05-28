@@ -39,6 +39,7 @@
     * [Code Signing Assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance)
   * Building Your App
     * [Local Builds](https://github.com/ProgressNS/sidekick-docs/wiki/Local-Builds)
+    * [Bundle with Webpack](https://github.com/ProgressNS/sidekick-docs/wiki/Bundle-Your-Code-with-Webpack)
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
