@@ -11,7 +11,7 @@
 * User Guide
   * Logging in Sidekick
     * [Log In or Log Out](https://github.com/ProgressNS/sidekick-docs/wiki/Log-In-or-Log-Out)
-    * [Switch Accounts]()
+    * [Switch Accounts](https://github.com/ProgressNS/sidekick-docs/wiki/Switch-Accounts)
   * Sidekick Settings
     * [Configure Proxy]()
     * [Configure Code Editor]()
