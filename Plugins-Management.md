@@ -55,7 +55,7 @@ In Sidekick, you can easily find, install, update and remove plugins, both as `d
 
 ## Next Steps
 
-Update your code to utilize the newly installed plugins and then [deploy your app on a connected device]({% slug deploy-on-device %}) to test the new functionality.
+Update your code to utilize the newly installed plugins and then [deploy your app on a connected device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device) to test the new functionality.
 
 ## See Also
 
