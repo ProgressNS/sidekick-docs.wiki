@@ -27,4 +27,4 @@
     * [Plugins Management](https://github.com/ProgressNS/sidekick-docs/wiki/Plugins-Management)
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
-  * [Known Issues]()
+  * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
