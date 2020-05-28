@@ -46,7 +46,7 @@
     * [Debugging](https://github.com/ProgressNS/sidekick-docs/wiki/Debugging-Your-App)
   * Publishing Your App
     * [Publishing to Google Play](https://github.com/ProgressNS/sidekick-docs/wiki/Publish-to-Google-Play)
-    * [Publishing to App Store]()
+    * [Publishing to App Store](https://github.com/ProgressNS/sidekick-docs/wiki/Publish-to-the-App-Store)
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
