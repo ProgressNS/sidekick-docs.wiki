@@ -19,8 +19,8 @@ To use the NativeScript Sidekick client and have access to the cloud services, y
 
 ## Next Steps
 
-Explore the [Getting Started Guide]({% slug gs-overview %}) to familiarize yourself further with NativeScript Sidekick or [Create a New App]({% slug create-app-from-template %}).
+Explore the [Getting Started Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide) to familiarize yourself further with NativeScript Sidekick or [Create a New App](https://github.com/ProgressNS/sidekick-docs/wiki/Create-App-From-Template).
 
 ## See Also
 
-* [Switch Between Available Accounts]({% slug switch-account %})
+* [Switch Between Available Accounts](https://github.com/ProgressNS/sidekick-docs/wiki/Switch-Accounts)
