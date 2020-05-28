@@ -16,4 +16,4 @@ NativeScript Sidekick requires access to the internet to work correctly. If your
 
 ## Next Steps
 
-Continue configuring NativeScript Sidekick by [choosing a preferred code editor]({% slug code-editor %}) or explore the [Getting Started Guide]({% slug gs-overview %}) to familiarize yourself further with the client.
+Continue configuring NativeScript Sidekick by [choosing a preferred code editor](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Code-Editor) or explore the [Getting Started Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide) to familiarize yourself further with the client.
