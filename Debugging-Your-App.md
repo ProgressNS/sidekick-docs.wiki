@@ -1,6 +1,6 @@
 # Debugging Your App
 
-Debug an app deployed on a connected device, Android emulator, or the iOS simulator. You can start a debugging session by following the procedure outlined below or by enabling the **Start Debugger** option when you [Deploy Your App on a Device]({% slug deploy-on-device %}).
+Debug an app deployed on a connected device, Android emulator, or the iOS simulator. You can start a debugging session by following the procedure outlined below or by enabling the **Start Debugger** option when you [Deploy Your App on a Device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device).
 
 ## Prerequisites
 
@@ -21,7 +21,7 @@ Debug an app deployed on a connected device, Android emulator, or the iOS simula
 
 ## Next Steps
 
-Learn how you can [LiveSync changes]({% slug livesync-changes %}) made to the code directly on the device, without the need to rebuild and redeploy your application.
+Learn how you can [LiveSync changes](https://github.com/ProgressNS/sidekick-docs/wiki/LiveSyncing-Your-Changes) made to the code directly on the device, without the need to rebuild and redeploy your application.
 
 ## See Also
 
