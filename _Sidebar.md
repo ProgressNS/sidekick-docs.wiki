@@ -20,7 +20,7 @@
     * [Open Existing App](https://github.com/ProgressNS/sidekick-docs/wiki/Open-Existing-App)
   * Configuring Your App
     * [Configure Your App](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Your-App)
-    * [General Properties]()
+    * [General Properties](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties)
     * [iOS Properties]()
     * [Android Properties]()
     * [Assets Management]()
