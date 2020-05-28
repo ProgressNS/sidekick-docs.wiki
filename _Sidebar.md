@@ -33,7 +33,7 @@
     * [Create Development Certificate](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Development)
     * [Create Distribution Certificate](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Distribution)
     * [Register an App ID](https://github.com/ProgressNS/sidekick-docs/wiki/Register-an-App-ID)
-    * []()
+    * [Register Devices](https://github.com/ProgressNS/sidekick-docs/wiki/Register-Devices-for-Development-and-Distribution)
     * []()
     * []()
     * []()
