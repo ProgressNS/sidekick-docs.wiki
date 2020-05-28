@@ -14,7 +14,7 @@
     * [Switch Accounts](https://github.com/ProgressNS/sidekick-docs/wiki/Switch-Accounts)
   * Sidekick Settings
     * [Configure Proxy](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Proxy)
-    * [Configure Code Editor]()
+    * [Configure Code Editor](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Code-Editor)
   * Creating Your App
     * [Create App From Template]()
     * [Open Existing App]()
