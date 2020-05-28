@@ -2,8 +2,8 @@ When your app is production-ready, you can build and publish it to the App Store
 
 ## Prerequisites
 
-* Verify that you have a matching certificate and provisioning profile for App Store distribution. For more information, see [Create a Certificate for Distribution]({% slug create-distribution-certificate %}) and [Create a Distribution Provisioning Profile]({% slug create-distribution-provisioning %}).
-* Verify that you have registered a bundle ID in the iOS Dev Center. For more information, see [Register an App ID]({% slug create-app-id %}).
+* Verify that you have a matching certificate and provisioning profile for App Store distribution. For more information, see [Create a Certificate for Distribution](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Distribution) and [Create a Distribution Provisioning Profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Distribution-Provisioning-Profile).
+* Verify that you have registered a bundle ID in the iOS Dev Center. For more information, see [Register an App ID](https://github.com/ProgressNS/sidekick-docs/wiki/Register-an-App-ID).
 * Verify that you have created an App Record in iTunes Connect. For more information, see the [Creating an iTunes Connect Record for an App](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Chapters/CreatingiTunesConnectRecord.html#//apple_ref/doc/uid/TP40011225-CH13-SW1) article from the official Apple documentation.
 
 ## Procedure
