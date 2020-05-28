@@ -27,4 +27,4 @@ To build and deploy your apps on an iOS device, you need to have them code signe
 
 ## Next Steps
 
-Now that you have created a temporary development certificate and provisioning profile, you can [Deploy and Test Your App on a Connected Device]({% slug deploy-on-device %}).
+Now that you have created a temporary development certificate and provisioning profile, you can [Deploy and Test Your App on a Connected Device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device).
