@@ -29,6 +29,15 @@
     * [Add New Page](https://github.com/ProgressNS/sidekick-docs/wiki/Add-New-Page)
   * Code Signing You App
     * [The iOS Developer Program](https://github.com/ProgressNS/sidekick-docs/wiki/The-iOS-Developer-Program)
+    * [Create a Certificate Signing Request](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-Signing-Request)
+    * []()
+    * []()
+    * []()
+    * []()
+    * []()
+    * []()
+    * []()
+
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
