@@ -10,4 +10,4 @@ If you already have an existing NativeScript app, you can open it in Sidekick an
 
 ## Next Steps
 
-Continue by [Configuring your App]({% slug configuring-your-app %}) to fit your specific requirements or directly [Deploy and Test Your App on a Connected Device]({% slug deploy-on-device %}).
+Continue by [Configuring your App](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Your-App) to fit your specific requirements or directly [Deploy and Test Your App on a Connected Device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device).
