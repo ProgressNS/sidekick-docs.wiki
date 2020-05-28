@@ -17,7 +17,7 @@
     * [Configure Code Editor](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Code-Editor)
   * Creating Your App
     * [Create App From Template](https://github.com/ProgressNS/sidekick-docs/wiki/Create-App-From-Template)
-    * [Open Existing App]()
+    * [Open Existing App](https://github.com/ProgressNS/sidekick-docs/wiki/Open-Existing-App)
   * Configuring Your App
     * [Configuring Your App]()
     * [General Properties]()
