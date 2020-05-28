@@ -6,7 +6,7 @@ You can create a distribution certificate in the [iOS Dev Center](https://develo
 
 ## Prerequisites
 
-* Verify that you have created a certificate signing request and stored the corresponding `CSR` file on your machine. For more information, see [Create a Certificate Signing Request]({% slug create-csr %}).
+* Verify that you have created a certificate signing request and stored the corresponding `CSR` file on your machine. For more information, see [Create a Certificate Signing Request](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-Signing-Request).
 
 ## Procedure
 
@@ -26,4 +26,4 @@ You can create a distribution certificate in the [iOS Dev Center](https://develo
 
 ## Next Steps
 
-Create a **[distribution provisioning profile]({% slug create-distribution-provisioning %})** in the [iOS Dev Center](https://developer.apple.com/membercenter).
+Create a **[distribution provisioning profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Distribution-Provisioning-Profile)** in the [iOS Dev Center](https://developer.apple.com/membercenter).
