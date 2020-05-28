@@ -7,7 +7,7 @@
 
 ## Get Started
 
-Ready to start your journey in the wondrous world of mobile development with NativeScript Sidekick? Then it is time to team up with your faithful sidekick and [get started]({% slug gs-overview %}).
+Ready to start your journey in the wondrous world of mobile development with NativeScript Sidekick? Then it is time to team up with your faithful sidekick and [get started](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide).
 
 ## Feedback
 
