@@ -20,8 +20,6 @@ To run NativeScript Sidekick, you need to have the latest version of the NativeS
 
 ## Step 4 (Optional): Install iOS and Android Requirements for Local Builds
 
-> If you plan on using only the Cloud build functionality, you should disregard this step.
-
 To build locally with NativeScript Sidekick, you need to set up each platform you intend to build for on your development machine.
 
 * [Set up a Windows machine](https://docs.nativescript.org/start/ns-setup-win)
