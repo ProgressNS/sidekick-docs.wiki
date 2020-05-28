@@ -32,7 +32,7 @@ You can quickly configure the icons and splash screens of your app by providing 
 
 ## Next Steps
 
-[Deploy your app on a connected device]({% slug deploy-on-device %}) to check the newly added icons and splash screens.
+[Deploy your app on a connected device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device) to check the newly added icons and splash screens.
 
 ## See Also
 
