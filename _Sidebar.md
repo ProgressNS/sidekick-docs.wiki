@@ -16,7 +16,7 @@
     * [Configure Proxy](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Proxy)
     * [Configure Code Editor](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Code-Editor)
   * Creating Your App
-    * [Create App From Template]()
+    * [Create App From Template](https://github.com/ProgressNS/sidekick-docs/wiki/Create-App-From-Template)
     * [Open Existing App]()
   * Configuring Your App
     * [Configuring Your App]()
