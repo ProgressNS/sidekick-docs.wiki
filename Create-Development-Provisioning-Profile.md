@@ -4,13 +4,13 @@ The development provisioning profile is the only provisioning profile that enabl
 
 You can create a development provisioning profile in the [iOS Dev Center](https://developer.apple.com/membercenter).
 
-> If you are using a Free Apple account, you can use the [code signing assistance]({% slug code-signing-assistance %}) feature of Sidekick to automatically generate temporary development certificate and provisioning profile.
+> If you are using a Free Apple account, you can use the [code signing assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance) feature of Sidekick to automatically generate temporary development certificate and provisioning profile.
 
 ## Prerequisites
 
-* Verify that you have a valid certificate for development created for your Apple developer account. For more information, see [Create a Certificate for Development]({% slug create-development-certificate %}).
-* Verify that you have registered an App ID for your app. For more information, see [Register an App ID]({% slug create-app-id %}).
-* Verify that you have registered at least one device with your Apple developer account. For more information, see [Register Devices]({% slug register-devices %}).
+* Verify that you have a valid certificate for development created for your Apple developer account. For more information, see [Create a Certificate for Development](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Development).
+* Verify that you have registered an App ID for your app. For more information, see [Register an App ID](https://github.com/ProgressNS/sidekick-docs/wiki/Register-an-App-ID).
+* Verify that you have registered at least one device with your Apple developer account. For more information, see [Register Devices](https://github.com/ProgressNS/sidekick-docs/wiki/Register-Devices-for-Development-and-Distribution).
 
 ## Procedure
 1. Open [iOS Dev Center](https://developer.apple.com/membercenter) in your favorite browser and log in.
@@ -28,4 +28,4 @@ You can create a development provisioning profile in the [iOS Dev Center](https:
 
 ## Next Steps
 
-Now that you have created a development certificate and provisioning profile, you can [Deploy and Test Your App on a Connected Device]({% slug deploy-on-device %}).
+Now that you have created a development certificate and provisioning profile, you can [Deploy and Test Your App on a Connected Device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device).
