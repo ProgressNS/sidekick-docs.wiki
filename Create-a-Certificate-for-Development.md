@@ -4,11 +4,11 @@ To run an app on an iOS device, you need to create it with development or an Ad 
 
 You can create a development certificate in the [iOS Dev Center](https://developer.apple.com/membercenter).
 
-> If you are using a Free Apple account, you can use the [code signing assistance]({% slug code-signing-assistance %}) feature of Sidekick to automatically generate temporary development certificate and provisioning profile.
+> If you are using a Free Apple account, you can use the [code signing assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance) feature of Sidekick to automatically generate temporary development certificate and provisioning profile.
 
 ## Prerequisites
 
-* Verify that you have created a certificate signing request and stored the corresponding `CSR` file on your machine. For more information, see [Create a Certificate Signing Request]({% slug create-csr %}).
+* Verify that you have created a certificate signing request and stored the corresponding `CSR` file on your machine. For more information, see [Create a Certificate Signing Request](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-Signing-Request).
 
 ## Procedure
 
