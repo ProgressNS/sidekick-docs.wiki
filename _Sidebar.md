@@ -27,6 +27,8 @@
     * [Plugins Management](https://github.com/ProgressNS/sidekick-docs/wiki/Plugins-Management)
   * Adding Pages
     * [Add New Page](https://github.com/ProgressNS/sidekick-docs/wiki/Add-New-Page)
+  * Code Signing You App
+    * [The iOS Developer Program](https://github.com/ProgressNS/sidekick-docs/wiki/The-iOS-Developer-Program)
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
