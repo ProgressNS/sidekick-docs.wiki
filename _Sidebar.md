@@ -3,3 +3,26 @@
   * [System Requirements](https://github.com/ProgressNS/sidekick-docs/wiki/Requirements)
   * [Installation](https://github.com/ProgressNS/sidekick-docs/wiki/Installation)
   * [Release Notes](https://github.com/ProgressNS/sidekick-docs/wiki/Release-Notes)
+* Get Started
+  * [Sidekick Getting Started Guide]()
+  * [Chapter 1 - Create and Configure Your App]()
+  * [Chapter 2 - Build Your App]()
+  * [Chapter 3 - Run Your App on a Device]()
+* User Guide
+  * Logging in Sidekick
+    * [Log In or Log Out]()
+    * [Switch Accounts]()
+  * Sidekick Settings
+    * [Configure Proxy]()
+    * [Configure Code Editor]()
+  * Creating Your App
+    * [Create App From Template]()
+    * [Open Existing App]()
+  * Configuring Your App
+    * [Configuring Your App]()
+    * [General Properties]()
+    * [iOS Properties]()
+    * [Android Properties]()
+    * [Assets Management]()
+    * [Plugins Management]()
+* Troubleshooting
