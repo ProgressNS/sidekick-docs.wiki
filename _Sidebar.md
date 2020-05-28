@@ -36,7 +36,7 @@
     * [Register Devices](https://github.com/ProgressNS/sidekick-docs/wiki/Register-Devices-for-Development-and-Distribution)
     * [Create Development Provisioning Profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-Development-Provisioning-Profile)
     * [Create Distribution Provisioning Profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Distribution-Provisioning-Profile)
-    * []()
+    * [Code Signing Assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance)
 
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
