@@ -24,4 +24,4 @@ To run your app on a device during the development process, you need to build an
 
 ## Next Steps
 
-Create a **[development provisioning profile]({% slug create-development-provisioning %})** or a **[distribution provisioning profile]({% slug create-distribution-provisioning %})** in the [iOS Dev Center](https://developer.apple.com/membercenter).
+Create a **[development provisioning profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-Development-Provisioning-Profile)** or a **[distribution provisioning profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Distribution-Provisioning-Profile)** in the [iOS Dev Center](https://developer.apple.com/membercenter).
