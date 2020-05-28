@@ -11,7 +11,7 @@ Based on the type of the modified files, the LiveSync will behave differently:
 ## Prerequisites
 
 * Verify that you have connected at least one physical device to your system or you have a running Android emulator or iOS simulator.
-* To build and deploy an app on an iOS device, you need a valid certificate and mobile provision. If you have a Free Apple Developer account, you can use the [Code Signing Assistance]({% slug code-signing-assistance %}) to automatically generate a temporary certificate and mobile provision. For more information about iOS code signing, see the [iOS Developer Program article]({% slug ios-developer-program %}).
+* To build and deploy an app on an iOS device, you need a valid certificate and mobile provision. If you have a Free Apple Developer account, you can use the [Code Signing Assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance) to automatically generate a temporary certificate and mobile provision. For more information about iOS code signing, see the [iOS Developer Program article](https://github.com/ProgressNS/sidekick-docs/wiki/The-iOS-Developer-Program).
 * To build an app in Release configuration and deploy it on an Android device, you need a valid Google Play self-signed code signing identity.
 
 ## Procedure
@@ -23,10 +23,10 @@ Based on the type of the modified files, the LiveSync will behave differently:
 1. Select a **Build Type**.
 1. Under **Configuration**, select **Debug**. LiveSync is enabled only for apps built-in debug configuration.
 1. (Optional) Enable **Clean Build**. Available only for **Cloud** builds. When you enable this option, any previously cached data will be ignored and your app will undergo a complete rebuild. Initiating a clean build may help you to resolve sporadic build failures.
-1. (Optional) Enable **Webpack**. For more information, see [Bundle Your Code with Webpack]({% slug webpack %}). 
+1. (Optional) Enable **Webpack**. For more information, see [Bundle Your Code with Webpack](https://github.com/ProgressNS/sidekick-docs/wiki/Bundle-Your-Code-with-Webpack). 
 1. (Optional) Enable **Start Debugger** to begin a debug session as soon as the app is deployed on the device. Start Debugger is available only in Debug Configuration.
 1. Click **Run on Device** and wait for the app to be deployed on the device.
 
 ## Next Steps
 
-Learn how you can [start a debugging session](debug-app) that will help you to identify and correct various issues.
+Learn how you can [start a debugging session](https://github.com/ProgressNS/sidekick-docs/wiki/Debugging-Your-App) that will help you to identify and correct various issues.
