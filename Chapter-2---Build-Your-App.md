@@ -14,7 +14,7 @@ In this chapter, you are going to learn about the cloud and local builds and wha
 You might ask yourself what are the differences between the Cloud and Local builds?
 
 * **No preliminary setup is required to build in the cloud** <br/>
-You do not need to install any additional SDKs or frameworks to build your app in the cloud. For example, you are not required to install the Android SDK or the Java Development Kit. In comparison, to build locally you need to set up your development machine as explained in the [Install iOS and Android Requirements for Local Builds]({% slug installation %}#step-4-optional-install-ios-and-android-requirements-for-local-builds) article.
+You do not need to install any additional SDKs or frameworks to build your app in the cloud. For example, you are not required to install the Android SDK or the Java Development Kit. In comparison, to build locally you need to set up your development machine as explained in the [Install iOS and Android Requirements for Local Builds](https://github.com/ProgressNS/sidekick-docs/wiki/Installation#step-4-optional-install-ios-and-android-requirements-for-local-builds) article.
 * **Build for iOS in the cloud on all major operating systems**<br/>
 The cloud builds negate the requirement to have a macOS system to build your app for iOS. You can use a Windows or Linux system to develop NativeScript apps for iOS.
 
