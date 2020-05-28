@@ -8,10 +8,8 @@ In NativeScript Sidekick, you can easily modify various application settings. In
 1. Launch NativeScript Sidekick and open your app.
 1. You can modify or configure various aspects of your app from the **Properties**, **Plugins**, **Assets**, and **Services** sections.
 	* For more information about the **Properties** tab and its separate sections, see:
-		* [General Properties]({% slug general-properties %})
-		* [iOS Properties]({% slug ios-properties %})
-		* [Android Properties]({% slug android-properties %})
-	* For more information about the **Plugins** tab, see [Plugins Management]({% slug plugins-management %}).
-	* For more information about the **Assets** tab, see [Assets Management]({% slug assets-management %}).
-	* For more information about the **Services** tab and its separate sections, see:
-		*  [Enterprise Auth]({% slug enterprise-auth %})
+		* [General Properties](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties)
+		* [iOS Properties](https://github.com/ProgressNS/sidekick-docs/wiki/iOS-Properties)
+		* [Android Properties](https://github.com/ProgressNS/sidekick-docs/wiki/Android-Properties)
+	* For more information about the **Plugins** tab, see [Plugins Management](https://github.com/ProgressNS/sidekick-docs/wiki/Plugins-Management).
+	* For more information about the **Assets** tab, see [Assets Management](https://github.com/ProgressNS/sidekick-docs/wiki/Assets-Management).
