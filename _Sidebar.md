@@ -40,10 +40,13 @@
   * Building Your App
     * [Local Builds](https://github.com/ProgressNS/sidekick-docs/wiki/Local-Builds)
     * [Bundle with Webpack](https://github.com/ProgressNS/sidekick-docs/wiki/Bundle-Your-Code-with-Webpack)
-  * Running You App
+  * Running Your App
     * [Deploying on a Device](https://github.com/ProgressNS/sidekick-docs/wiki/Deploying-Your-App-on-a-Device)
     * [Livesyncing Code Changes](https://github.com/ProgressNS/sidekick-docs/wiki/LiveSyncing-Your-Changes)
     * [Debugging](https://github.com/ProgressNS/sidekick-docs/wiki/Debugging-Your-App)
+  * Publishing Your App
+    * [Publishing to Google Play](https://github.com/ProgressNS/sidekick-docs/wiki/Publish-to-Google-Play)
+    * [Publishing to App Store]()
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
