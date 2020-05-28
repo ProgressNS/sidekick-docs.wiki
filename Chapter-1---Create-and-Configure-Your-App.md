@@ -12,7 +12,7 @@ In this chapter, you are going to learn how to create a NativeScript app in Side
 
 The initial launch of NativeScript Sidekick will present you with a view containing the "Create" and "Open" buttons and the "You haven't created any apps yet" message. Later on, from this view, you will be able to see and manage all apps that are associated with Sidekick. 
 
-To start creating a new NativeScript app, click on the **Create** button. This will open the **Create App** dialog where you need to set the name of your app, select a folder in which it will be placed and provide an application identifier (App ID). For more information about these settings, see [General Settings]({% slug general-properties %}). Do not worry if you get something wrong, most of these settings can be modified later on from the **App Settings** panel.
+To start creating a new NativeScript app, click on the **Create** button. This will open the **Create App** dialog where you need to set the name of your app, select a folder in which it will be placed and provide an application identifier (App ID). For more information about these settings, see [General Settings](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties). Do not worry if you get something wrong, most of these settings can be modified later on from the **App Settings** panel.
 
 Additionally, you need to select a project type and a starting template. For this tutorial, we recommend that you select the **Angular & TypeScript** project type and the **Master-Detail with Firebase** template. We believe this template offers the most fulfilling experience and will show you the true power of NativeScript.
 
@@ -22,9 +22,9 @@ Make sure that you have provided all the required information and click on the *
 
 Sidekick will open the newly created app automatically and show the **General** tab of the **App Settings** panel. In this tab, you will see some familiar settings, as well as some new ones. For example, the **Application Version** property can be used to create uniform versioning for your Android and iOS builds. However, did you notice that the Application Version field is disabled and cannot be edited? Let's fix this. 
 
-To enable the Application Version field, you need to open the **Android** tab in **App Settings**, set the **Application Version Code** to `10000`, and press **Save**. Now, if you go back to the **General** tab, you will see that **Application Version** is enabled. If you change this value to 1.1.0, the **Application Version** and **Application Build Version** in the **iOS** tab, and the **Application Version** and **Application Version Code** in the **Android** tab will be updated accordingly. The exact formula used to calculate these values is shown in [General Settings]({% slug general-properties %}). 
+To enable the Application Version field, you need to open the **Android** tab in **App Settings**, set the **Application Version Code** to `10000`, and press **Save**. Now, if you go back to the **General** tab, you will see that **Application Version** is enabled. If you change this value to 1.1.0, the **Application Version** and **Application Build Version** in the **iOS** tab, and the **Application Version** and **Application Version Code** in the **Android** tab will be updated accordingly. The exact formula used to calculate these values is shown in [General Settings](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties). 
 
-You can also modify platform-specific settings. For a detailed explanation on each property, see [Android Settings]({% slug android-properties %}) and [iOS Settings]({% slug ios-properties %}).
+You can also modify platform-specific settings. For a detailed explanation on each property, see [Android Settings](https://github.com/ProgressNS/sidekick-docs/wiki/Android-Properties) and [iOS Settings](https://github.com/ProgressNS/sidekick-docs/wiki/iOS-Properties).
 
 ## 1.3: Include a plugin
 
