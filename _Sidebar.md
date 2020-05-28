@@ -24,5 +24,5 @@
     * [iOS Properties](https://github.com/ProgressNS/sidekick-docs/wiki/iOS-Properties)
     * [Android Properties](https://github.com/ProgressNS/sidekick-docs/wiki/Android-Properties)
     * [Assets Management](https://github.com/ProgressNS/sidekick-docs/wiki/Assets-Management)
-    * [Plugins Management]()
+    * [Plugins Management](https://github.com/ProgressNS/sidekick-docs/wiki/Plugins-Management)
 * Troubleshooting
