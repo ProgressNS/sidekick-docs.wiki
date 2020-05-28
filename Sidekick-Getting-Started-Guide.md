@@ -5,5 +5,5 @@ Welcome to the NativeScript Sidekick getting started guide. In this tutorial, yo
 > In order to start this tutorial, you need to have Sidekick installed and configured properly. To do this, you should follow the steps outlined in the [Complete NativeScript Sidekick Installation Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Installation).
 
 <div class="next-chapter-link-container">
-  <a href="create-app">Continue to Chapter 1 - Create and Configure Your App</a>
+  <a href="https://github.com/ProgressNS/sidekick-docs/wiki/Chapter-1---Create-and-Configure-Your-App">Continue to Chapter 1 - Create and Configure Your App</a>
 </div>
