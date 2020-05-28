@@ -4,7 +4,7 @@
   * [Installation](https://github.com/ProgressNS/sidekick-docs/wiki/Installation)
   * [Release Notes](https://github.com/ProgressNS/sidekick-docs/wiki/Release-Notes)
 * Get Started
-  * [Sidekick Getting Started Guide]()
+  * [Sidekick Getting Started Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide)
   * [Chapter 1 - Create and Configure Your App]()
   * [Chapter 2 - Build Your App]()
   * [Chapter 3 - Run Your App on a Device]()
