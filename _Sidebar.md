@@ -31,7 +31,7 @@
     * [The iOS Developer Program](https://github.com/ProgressNS/sidekick-docs/wiki/The-iOS-Developer-Program)
     * [Create a Certificate Signing Request](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-Signing-Request)
     * [Create Development Certificate](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Development)
-    * []()
+    * [Create Distribution Certificate](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Distribution)
     * []()
     * []()
     * []()
