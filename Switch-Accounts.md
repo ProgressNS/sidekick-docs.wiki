@@ -10,8 +10,8 @@ When you are logged in NativeScript Sidekick and you are an owner or a member of
 
 ## Next Steps
 
-Explore the [Getting Started Guide]({% slug gs-overview %}) to familiarize yourself further with NativeScript Sidekick or [Create a New App]({% slug create-app-from-template %}).
+Explore the [Getting Started Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide) to familiarize yourself further with NativeScript Sidekick or [Create a New App](https://github.com/ProgressNS/sidekick-docs/wiki/Create-App-From-Template).
 
 ## See Also
 
-* [Log In or Log Out in Sidekick]({% slug logging-in %})
+* [Log In or Log Out in Sidekick](https://github.com/ProgressNS/sidekick-docs/wiki/Log-In-or-Log-Out)
