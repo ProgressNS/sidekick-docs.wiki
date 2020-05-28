@@ -47,5 +47,5 @@ Now that you have a certificate and mobile provision, let's move on and actually
 When the build process is complete, you will be presented with a local path to the produced application package (`IPA`). You can install the `IPA` manually on a device through iTunes. If you have used the code signing assistance, you can install the app only on the devices connected to your machine while you were generating the temporary certificate and mobile provision.
 
 <div class="next-chapter-link-container">
-  <a href="run-on-device">Continue to Chapter 3 - Run Your App on a Device</a>
+  <a href="https://github.com/ProgressNS/sidekick-docs/wiki/Chapter-3---Run-Your-App-on-a-Device">Continue to Chapter 3 - Run Your App on a Device</a>
 </div>
