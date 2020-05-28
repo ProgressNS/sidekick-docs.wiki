@@ -25,6 +25,8 @@
     * [Android Properties](https://github.com/ProgressNS/sidekick-docs/wiki/Android-Properties)
     * [Assets Management](https://github.com/ProgressNS/sidekick-docs/wiki/Assets-Management)
     * [Plugins Management](https://github.com/ProgressNS/sidekick-docs/wiki/Plugins-Management)
+  * Adding Pages
+    * [Add New Page](https://github.com/ProgressNS/sidekick-docs/wiki/Add-New-Page)
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
