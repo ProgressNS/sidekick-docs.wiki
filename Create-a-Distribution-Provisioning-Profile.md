@@ -6,8 +6,8 @@ You can create a distribution provisioning profile in the [iOS Dev Center](https
 
 ## Prerequisites
 
-* Verify that you have a valid certificate for production created for your Apple developer account. For more information, see [Create a Certificate for Distribution]({% slug create-distribution-certificate %}).
-* Verify that you have registered an App ID for your app. For more information, see [Register an App ID]({% slug create-app-id %}).
+* Verify that you have a valid certificate for production created for your Apple developer account. For more information, see [Create a Certificate for Distribution](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-for-Distribution).
+* Verify that you have registered an App ID for your app. For more information, see [Register an App ID](https://github.com/ProgressNS/sidekick-docs/wiki/Register-an-App-ID).
 
 ## Procedure
 
@@ -24,4 +24,4 @@ You can create a distribution provisioning profile in the [iOS Dev Center](https
 
 ## Next Steps
 
-Now that you have created a distribution certificate and provisioning profile, you can build your app in Release configuration and publish the produced app package to the App Store. For more information, see [Cloud Builds]({% slug cloud-build %}) and [Local Builds]({% slug local-build %}).
+Now that you have created a distribution certificate and provisioning profile, you can build your app in Release configuration and publish the produced app package to the App Store. For more information, see [Local Builds](https://github.com/ProgressNS/sidekick-docs/wiki/Local-Builds).
