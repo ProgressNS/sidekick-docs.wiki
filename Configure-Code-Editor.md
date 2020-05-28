@@ -14,4 +14,4 @@ Before you can use the **Open in Editor** button to open your app directly in yo
 
 ## Next Steps
 
-Explore the [Getting Started Guide]({% slug gs-overview %}) to familiarize yourself further with NativeScript Sidekick or [Create a New App]({% slug create-app-from-template %}).
+Explore the [Getting Started Guide](https://github.com/ProgressNS/sidekick-docs/wiki/Sidekick-Getting-Started-Guide) to familiarize yourself further with NativeScript Sidekick or [Create a New App](https://github.com/ProgressNS/sidekick-docs/wiki/Create-App-From-Template).
