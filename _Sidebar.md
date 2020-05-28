@@ -21,7 +21,7 @@
   * Configuring Your App
     * [Configure Your App](https://github.com/ProgressNS/sidekick-docs/wiki/Configure-Your-App)
     * [General Properties](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties)
-    * [iOS Properties]()
+    * [iOS Properties](https://github.com/ProgressNS/sidekick-docs/wiki/iOS-Properties)
     * [Android Properties]()
     * [Assets Management]()
     * [Plugins Management]()
