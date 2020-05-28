@@ -23,6 +23,6 @@
     * [General Properties](https://github.com/ProgressNS/sidekick-docs/wiki/General-Properties)
     * [iOS Properties](https://github.com/ProgressNS/sidekick-docs/wiki/iOS-Properties)
     * [Android Properties](https://github.com/ProgressNS/sidekick-docs/wiki/Android-Properties)
-    * [Assets Management]()
+    * [Assets Management](https://github.com/ProgressNS/sidekick-docs/wiki/Assets-Management)
     * [Plugins Management]()
 * Troubleshooting
