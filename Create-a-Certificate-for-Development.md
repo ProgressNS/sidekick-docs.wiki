@@ -27,4 +27,4 @@ You can create a development certificate in the [iOS Dev Center](https://develop
 
 ## Next Steps
 
-Create a **[development provisioning profile]({% slug create-development-provisioning %})** in the [iOS Dev Center](https://developer.apple.com/membercenter).
+Create a **[development provisioning profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-Development-Provisioning-Profile)** in the [iOS Dev Center](https://developer.apple.com/membercenter).
