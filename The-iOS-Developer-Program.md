@@ -10,4 +10,4 @@ After you enroll in the Apple iOS Developer Program or the Apple iOS Developer E
 
 ## Next Steps
 
-Create a **[certificate signing request]({% slug create-csr %})** in NativeScript Sidekick.
+Create a **[certificate signing request](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Certificate-Signing-Request)** in NativeScript Sidekick.
