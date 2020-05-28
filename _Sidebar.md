@@ -37,7 +37,8 @@
     * [Create Development Provisioning Profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-Development-Provisioning-Profile)
     * [Create Distribution Provisioning Profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-a-Distribution-Provisioning-Profile)
     * [Code Signing Assistance](https://github.com/ProgressNS/sidekick-docs/wiki/Code-Signing-Assistance)
-
+  * Building Your App
+    * [Local Builds]()
 * Troubleshooting
   * [FAQ](https://github.com/ProgressNS/sidekick-docs/wiki/Frequently-Asked-Questions)
   * [Known Issues](https://github.com/ProgressNS/sidekick-docs/wiki/Known-Issues)
