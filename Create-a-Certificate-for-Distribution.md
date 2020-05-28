@@ -20,7 +20,7 @@ You can create a distribution certificate in the [iOS Dev Center](https://develo
 	* If you are enrolled in the iOS Developer Enterprise Program, select **In-House and Ad Hoc** and click **Continue**.
 1. On the About Creating a Certificate Signing Request (CSR) page, click **Continue**.
 1. On the Generate your certificate page, click **Choose File**.
-1. Browse to the location where the `CSR` file for your certificate signing request is stored, select it and confirm the upload.
+1. Browse to the location where the `CSR` file for your certificate signing request is stored, select it, and confirm the upload.
 1. Click **Continue**.
 1. (Optional) Click **Download** to download your certificate.
 
