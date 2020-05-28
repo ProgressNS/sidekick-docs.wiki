@@ -9,7 +9,7 @@ In this chapter, you are going to learn about the cloud and local builds and wha
 * [2.2: Build for Android](#22-build-for-android)
 * [2.3: Build for iOS](#23-build-for-ios)
 
-## 2.1: Cloud builds or Local builds
+## 2.1: Local builds
 
 You might ask yourself what are the differences between the Cloud and Local builds?
 
