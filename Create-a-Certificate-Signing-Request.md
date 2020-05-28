@@ -20,4 +20,4 @@ Creating a certificate signing request (CSR) is a prerequisite for creating a ce
 
 ## Next Steps
 
-Create a **[development provisioning profile]({% slug create-development-provisioning %})** or a **[distribution provisioning profile]({% slug create-distribution-provisioning %})** in the [iOS Dev Center](https://developer.apple.com/membercenter).
+Create a **[development provisioning profile]({% slug create-development-provisioning %})** or a **[distribution provisioning profile](https://github.com/ProgressNS/sidekick-docs/wiki/Create-Development-Provisioning-Profile)** in the [iOS Dev Center](https://developer.apple.com/membercenter).
