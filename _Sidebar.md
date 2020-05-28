@@ -10,7 +10,7 @@
   * [Chapter 3 - Run Your App on a Device](https://github.com/ProgressNS/sidekick-docs/wiki/Chapter-3---Run-Your-App-on-a-Device)
 * User Guide
   * Logging in Sidekick
-    * [Log In or Log Out]()
+    * [Log In or Log Out](https://github.com/ProgressNS/sidekick-docs/wiki/Log-In-or-Log-Out)
     * [Switch Accounts]()
   * Sidekick Settings
     * [Configure Proxy]()
