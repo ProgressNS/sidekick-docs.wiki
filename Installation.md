@@ -13,9 +13,9 @@ To run NativeScript Sidekick, you need to have the latest version of the NativeS
 ## Step 3: Download and Install Sidekick
 
 1. Download the installation file appropriate for your operating system:
-	* [Windows 64-bit](https://www.nativescript.org/nativescript-sidekick/download-windows-latest)
-	* [macOS 64-bit](https://www.nativescript.org/nativescript-sidekick/download-macos-latest)
-	* [Linux 64-bit](https://www.nativescript.org/nativescript-sidekick/download-linux-latest)
+	* [Windows 64-bit](https://sk-autoupdates.nativescript.cloud/v1/update/official/win/NativeScriptSidekickSetup.exe)
+	* [macOS 64-bit](https://sk-autoupdates.nativescript.cloud/v1/update/official/mac/NativeScriptSidekick.dmg)
+	* [Linux 64-bit](https://sk-autoupdates.nativescript.cloud/v1/update/official/linux/NativeScriptSidekick-amd64.deb)
 2. Run the downloaded installable and complete the installation.
 
 ## Step 4 (Optional): Install iOS and Android Requirements for Local Builds
