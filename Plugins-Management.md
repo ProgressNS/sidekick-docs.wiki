@@ -3,7 +3,6 @@
 In Sidekick, you can easily find, install, and update various NativeScript plugins and npm packages to extend the functionality of your app.
 
 1.	[What are NativeScript plugins](#what-are-nativescript-plugins)
-1.	[The NativeScript Marketplace](#the-nativescript-marketplace)
 1.	[NativeScript plugins in Sidekick](#nativescript-plugins-in-sidekick)
 	1.	[Install new plugins](#install-new-plugins)
 	1.	[Update existing plugins](#update-existing-plugins)
@@ -16,12 +15,6 @@ The NativeScript plugins are npm packages with some added native functionality. 
 The `dependencies` are plugins required by your app at run time. There are a lot of plugins that you can use as dependencies, including, but not limited to plugins that introduce a UI component (calendar, drop-down, picker), plugins that give you access to a native API (camera, geolocation), plugins that allow you to use a third-party SDK (Kinvey, Google Maps, Facebook). 
 
 The `devDependencies` are the plugins or npm packages required by your app only during the development phase. Usually, those are plugins that introduce functionality like unit testing, TypeScript to JavaScript transpilation, obfuscation, to name a few.    
-
-## The NativeScript Marketplace
-
-Progress manages the [NativeScript Marketplace](https://market.nativescript.org/), a collection of free to use NativeScript plugins that can easily be integrated into your native mobile app. 
-
-Some of the plugins are marked as `verified`, which means that they are created and maintained by Progress or trusted partners and satisfy a [long list of criteria](https://github.com/NativeScript/marketplace-feedback/blob/master/docs/verified-plugins.md). The verified plugins are high in quality and reliability and are always kept up-to-date with the latest versions of NativeScript.
 
 ## NativeScript plugins in Sidekick
 
