@@ -1,26 +1,14 @@
 
 # Chapter 2 - Build Your App
 
-In this chapter, you are going to learn about the cloud and local builds and what are the most important difference between the two. You will also see what are the requirements and steps needed to build your app for Android and iOS.  
+In this chapter, you are going to learn what are the requirements and steps needed to build your app for Android and iOS.  
 
 ## Table of contents
 
-* [2.1: Cloud builds or Local builds](#21-cloud-builds-or-local-builds)
-* [2.2: Build for Android](#22-build-for-android)
-* [2.3: Build for iOS](#23-build-for-ios)
+* [2.1: Build for Android](#22-build-for-android)
+* [2.2: Build for iOS](#23-build-for-ios)
 
-## 2.1: Local builds
-
-You might ask yourself what are the differences between the Cloud and Local builds?
-
-* **No preliminary setup is required to build in the cloud** <br/>
-You do not need to install any additional SDKs or frameworks to build your app in the cloud. For example, you are not required to install the Android SDK or the Java Development Kit. In comparison, to build locally you need to set up your development machine as explained in the [Install iOS and Android Requirements for Local Builds](https://github.com/ProgressNS/sidekick-docs/wiki/Installation#step-4-optional-install-ios-and-android-requirements-for-local-builds) article.
-* **Build for iOS in the cloud on all major operating systems**<br/>
-The cloud builds negate the requirement to have a macOS system to build your app for iOS. You can use a Windows or Linux system to develop NativeScript apps for iOS.
-
-> To build your apps in the cloud, you need a Telerik account. You can create one for free from [here](https://www.telerik.com/login/v2/telerik).
-
-## 2.2: Build for Android
+## 2.1: Build for Android
 
 Let's see what are the requirements to build your app for Android. As mentioned above, to build Android apps locally, you need to have all the requirements installed on your machine. In this tutorial, we are going to build the app in **Debug** configuration. However, if you plan on building the app in **Release** configuration, you need to have a valid Google Play certificate. 
 
@@ -32,7 +20,7 @@ While you are waiting, you might want to inspect the log produced during a build
 
 When the build process is complete, you will be presented with a QR code and a local path to the produced application package (`APK`). You can install the `APK` manually or use an Android device with an installed barcode scanner app to scan the QR code. This will download your app directly on the device. 
 
-## 2.3: Build for iOS
+## 2.2: Build for iOS
 
 It is time to see how you can build your app for iOS. As mentioned above, to build iOS apps locally, you need to have a properly configured macOS system. 
 
