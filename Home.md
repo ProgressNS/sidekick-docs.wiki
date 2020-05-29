@@ -1,9 +1,6 @@
 # Welcome to NativeScript Sidekick
 
-[NativeScript Sidekick](https://www.nativescript.org/nativescript-sidekick) is a lightweight but powerful GUI client that runs on your desktop and is available for Windows, macOS, and Linux. It enhances the power of the NativeScript Command-Line Interface (CLI) and simplifies the entire process of developing a mobile application. Sidekick is designed to be an unobtrusive companion that complements your favorite code editor, IDE, source control system and any other tools you use.
-
-
-> New to NativeScript? More information about this awesome mobile development technology can be found in the [official NativeScript documentation](https://docs.nativescript.org/).
+NativeScript Sidekick is a lightweight but powerful GUI client that runs on your desktop and is available for Windows, macOS, and Linux. It enhances the power of the NativeScript Command-Line Interface (CLI) and simplifies the entire process of developing a mobile application. Sidekick is designed to be an unobtrusive companion that complements your favorite code editor, IDE, source control system and any other tools you use.
 
 ## Get Started
 
