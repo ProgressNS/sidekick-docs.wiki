@@ -1,5 +1,14 @@
 # Release Notes
 
+## v1.20.0 - 02 June 2020
+
+* Removed cloud builds functionality. In case you still need to use cloud builds, you can follow [this blog post](https://www.nativescript.org/blog/migration-of-nativescript-cloud-builds-to-circle-ci) how to migrate to CircleCI.
+* Removed UI for setting provision and certificate for iOS device, as you cannot use them for local builds.
+* Removed accounts switching functionality and information for remaining builds in the account.
+* Removed publish functionality. In case you want to publish your app, you can use the [nativescript-remote-builds](https://github.com/NativeScript/nativescript-remote-builds#usage) plugin and publish your app through CircleCI integration.
+* Removed requirement to have NativeScript CLI globally installed. Now, NativeScript Sidekick has its own version of the NativeScript CLI integrated in it.
+
+
 ## v1.10.0 - 23 May 2018
 
 > To run NativeScript Sidekick, you need to have NativeScript CLI version **4.0.2** or later installed on your machine.
