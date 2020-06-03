@@ -1,4 +1,8 @@
 # Release Notes
+## v1.20.1 - 03 June 2020
+
+* Fixed link to EULA.
+* Fixed npm search to use `registry.npmjs.org` instead of `npms.io`.
 
 ## v1.20.0 - 02 June 2020
 
